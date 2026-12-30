@@ -14,6 +14,4 @@ Previously, I worked at [Axon Active](https://axonactive.com) and [mesoneer](htt
 
 I am also a dedicated investor and a parent of two kids.
 
-<hr/>
-
-_What I write here is my own take, not necessarily my current or past employers’ views._
+What I write here is my own take, not necessarily my current or past employers’ views.
