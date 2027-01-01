@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "OIDC Token Resigning: Preserving IdP Access in a Custom Auth Proxy"
+title: "OIDC Token Resigning"
 date: 2026-02-24
 categories: System-Design
 tags: OIDC
@@ -150,7 +150,7 @@ To get user info from IdP, we store the original IdP token in the user's token c
 As the token is transferred through many nodes on the internet, there might be a node that validates the size of the HTTP header. We need to ensure the size is as small as possible. Do we have a limit for token size? I found a good answer here: https://stackoverflow.com/questions/58886161/is-there-a-limit-on-the-size-and-number-of-oidc-1-0-claims. Let's say there is no specific limit because tt depends on the infrastructure. And, the technical limit could be 8k bytes.
 
 ### Other considerations
-- Ensure required fields of UserInfo as it integrates with various platforms. I mentioned this point in [this journal](#link).
+- Ensure required fields of UserInfo as it integrates with various platforms.
 - No need to attach the original token to the ID token; only the Access Token is needed. Why? Because we should only support Access Token to fetch UserInfo endpoint as mentioned in the OpenID Connect spec.
 
 References:
